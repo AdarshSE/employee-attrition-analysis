@@ -1,0 +1,32 @@
+category,group,employees,left,attrition_pct
+Department,Human Resources,63,12,19.05
+Department,Research & Development,961,133,13.84
+Department,Sales,446,92,20.63
+JobRole,Healthcare Representative,131,9,6.87
+JobRole,Human Resources,52,12,23.08
+JobRole,Laboratory Technician,259,62,23.94
+JobRole,Manager,102,5,4.9
+JobRole,Manufacturing Director,145,10,6.9
+JobRole,Research Director,80,2,2.5
+JobRole,Research Scientist,292,47,16.1
+JobRole,Sales Executive,326,57,17.48
+JobRole,Sales Representative,83,33,39.76
+TenureGroup,0-2 years,342,102,29.82
+TenureGroup,3-5 years,434,60,13.82
+TenureGroup,6-10 years,448,55,12.28
+TenureGroup,11+ years,246,20,8.13
+SalaryBand,Below 3000,395,113,28.61
+SalaryBand,3000-5999,519,66,12.72
+SalaryBand,6000-9999,275,33,12.0
+SalaryBand,10000+,281,25,8.9
+OverTime,No,1054,110,10.44
+OverTime,Yes,416,127,30.53
+BusinessTravel,Non-Travel,150,12,8.0
+BusinessTravel,Travel_Frequently,277,69,24.91
+BusinessTravel,Travel_Rarely,1043,156,14.96
+JobSatisfaction,1,289,66,22.84
+JobSatisfaction,2,280,46,16.43
+JobSatisfaction,3,442,73,16.52
+JobSatisfaction,4,459,52,11.33
+Gender,Female,588,87,14.8
+Gender,Male,882,150,17.01

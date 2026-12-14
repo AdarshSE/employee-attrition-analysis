@@ -1,0 +1,8 @@
+test,result
+No duplicate employee IDs,PASS
+No missing values,PASS
+Age is between 18 and 65,PASS
+Python total equals SQL total,PASS
+Every fact row has matching dimension rows,PASS
+Row with missing tenure is left out without error,PASS
+Department with a single employee gives a valid rate,PASS

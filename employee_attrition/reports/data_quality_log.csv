@@ -1,0 +1,8 @@
+issue,rule_applied,rows_affected
+Missing values,Checked every column,0
+Duplicate rows,Checked full rows,0
+Duplicate employee IDs,EmployeeNumber must be unique,0
+Invalid age,Age must be 18 to 65,0
+Invalid tenure,Company years cannot exceed total working years,0
+Constant columns,"Dropped EmployeeCount, Over18, StandardHours",1470
+Added columns,"AttritionFlag, TenureGroup, SalaryBand",1470

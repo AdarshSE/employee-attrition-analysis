@@ -1,0 +1,36 @@
+table,column,type,description,example_or_rule
+hr_clean,Age,Integer,Age in years,18 to 60
+hr_clean,Attrition,Text,Whether the employee left,"Yes, No"
+hr_clean,BusinessTravel,Text,How often the employee travels,"Travel_Rarely, Travel_Frequently, Non-Travel"
+hr_clean,DailyRate,Integer,Daily rate,102 to 1499
+hr_clean,Department,Text,Department name,"Sales, Research & Development, Human Resources"
+hr_clean,DistanceFromHome,Integer,Distance from home to office,1 to 29
+hr_clean,Education,Integer,Education level (1 Below College to 5 Doctor),1 to 5
+hr_clean,EducationField,Text,Field of study,"Life Sciences, Other, Medical, Marketing"
+hr_clean,EmployeeNumber,Integer,Unique employee ID,1 to 2068
+hr_clean,EnvironmentSatisfaction,Integer,Rating 1 Low to 4 Very High,1 to 4
+hr_clean,Gender,Text,Gender,"Female, Male"
+hr_clean,HourlyRate,Integer,Hourly rate,30 to 100
+hr_clean,JobInvolvement,Integer,Rating 1 Low to 4 Very High,1 to 4
+hr_clean,JobLevel,Integer,Job level 1 to 5,1 to 5
+hr_clean,JobRole,Text,Job title,"Sales Executive, Research Scientist, Laboratory Technician, Manufacturing Director"
+hr_clean,JobSatisfaction,Integer,Rating 1 Low to 4 Very High,1 to 4
+hr_clean,MaritalStatus,Text,Marital status,"Single, Married, Divorced"
+hr_clean,MonthlyIncome,Integer,Monthly income (currency not stated),1009 to 19999
+hr_clean,MonthlyRate,Integer,Monthly rate,2094 to 26999
+hr_clean,NumCompaniesWorked,Integer,Number of companies worked at,0 to 9
+hr_clean,OverTime,Text,Works overtime,"Yes, No"
+hr_clean,PercentSalaryHike,Integer,Last salary hike in percent,11 to 25
+hr_clean,PerformanceRating,Integer,Rating; only 3 and 4 appear,3 to 4
+hr_clean,RelationshipSatisfaction,Integer,Rating 1 Low to 4 Very High,1 to 4
+hr_clean,StockOptionLevel,Integer,Stock option level 0 to 3,0 to 3
+hr_clean,TotalWorkingYears,Integer,Total years of work experience,0 to 40
+hr_clean,TrainingTimesLastYear,Integer,Trainings attended last year,0 to 6
+hr_clean,WorkLifeBalance,Integer,Rating 1 Bad to 4 Best,1 to 4
+hr_clean,YearsAtCompany,Integer,Years at this company,0 to 40
+hr_clean,YearsInCurrentRole,Integer,Years in current role,0 to 18
+hr_clean,YearsSinceLastPromotion,Integer,Years since last promotion,0 to 15
+hr_clean,YearsWithCurrManager,Integer,Years with current manager,0 to 17
+hr_clean,AttritionFlag,Integer,"1 = left, 0 = stayed",0 to 1
+hr_clean,TenureGroup,Text,Group based on YearsAtCompany,"6-10 years, 0-2 years, 3-5 years, 11+ years"
+hr_clean,SalaryBand,Text,Group based on MonthlyIncome,"3000-5999, Below 3000, 6000-9999, 10000+"

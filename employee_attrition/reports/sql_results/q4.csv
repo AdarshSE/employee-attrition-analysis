@@ -1,0 +1,5 @@
+tenure_group,employees,attrition_pct,change_from_previous
+0-2 years,342,29.82,
+3-5 years,434,13.82,-16.0
+6-10 years,448,12.28,-1.54
+11+ years,246,8.13,-4.15
