@@ -24,6 +24,7 @@ employee_attrition/
 ├── sql/              schema.sql, schema_oracle.sql, queries.sql
 ├── tests/            test_pipeline.py
 ├── reports/          results, charts, manual check
+├── app/              streamlit application
 └── attrition_dashboard.pbix
 ```
 
